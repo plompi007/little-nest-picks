@@ -7,4 +7,5 @@ h1{font-size:2rem;line-height:1.25;margin:.2em 0 .4em}h2{font-size:1.35rem;margi
 .card ul{padding-left:20px;margin:.4em 0}.btn{display:inline-block;font-family:Arial,sans-serif;background:#c98a4b;color:#fff;padding:11px 18px;border-radius:24px;text-decoration:none;font-weight:bold;margin-top:8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}.grid a{display:block;background:#fff;border:1px solid #eadfd3;border-radius:12px;padding:16px;text-decoration:none;color:#2f2a26}
 .grid a span{display:block;font-family:Arial,sans-serif;font-size:.85rem;color:#7a6a5c;margin-top:4px}
+.hero{display:block;width:100%;height:auto;border-radius:16px;margin:0 0 18px}.grid a img{display:block;width:100%;height:auto;border-radius:10px;margin-bottom:10px}
 footer{font-family:Arial,sans-serif;font-size:.8rem;text-align:center;color:#7a6a5c;padding:20px;border-top:1px solid #eadfd3}
